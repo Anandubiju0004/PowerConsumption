@@ -1,0 +1,20 @@
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+
+# Data files
+data/*.csv
+
+# Model files
+models/*.pkl
+models/*.joblib
+
+# Output files
+outputs/*.csv
+
+# VSCode settings
+.vscode/
